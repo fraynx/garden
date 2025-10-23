@@ -1,0 +1,149 @@
+#level-1 {
+  display: grid;
+  grid-template-columns: 60px 60px;
+  grid-template-rows: 60px 60px 60px;
+  gap: 2px;
+}
+
+#level-2 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  grid-template-areas:
+    "peas peas"
+    "onions tomatoes"
+    "lettuce carrots";
+}
+
+#level-2 .peas {
+  grid-area: peas;
+}
+#level-2 .onions {
+  grid-area: onions;
+}
+#level-2 .tomatoes {
+  grid-area: tomatoes;
+}
+#level-2 .lettuce {
+  grid-area: lettuce;
+}
+#level-2 .carrots {
+  grid-area: carrots;
+}
+
+#level-3 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  grid-template-areas:
+    "peas onions onions"
+    "tomatoes tomatoes lettuce"
+    "carrots carrots carrots";
+}
+#level-3 .peas {
+  grid-area: peas;
+}
+#level-3 .onions {
+  grid-area: onions;
+}
+#level-3 .tomatoes {
+  grid-area: tomatoes;
+}
+#level-3 .lettuce {
+  grid-area: lettuce;
+}
+#level-3 .carrots {
+  grid-area: carrots;
+}
+
+#level-4 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr;
+  grid-template-areas:
+    "peas peas onions carrots"
+    "tomatoes lettuce onions carrots";
+}
+#level-4 .peas {
+  grid-area: peas;
+}
+#level-4 .onions {
+  grid-area: onions;
+}
+#level-4 .tomatoes {
+  grid-area: tomatoes;
+}
+#level-4 .lettuce {
+  grid-area: lettuce;
+}
+#level-4 .carrots {
+  grid-area: carrots;
+}
+
+#level-5 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr;
+  grid-template-areas:
+    "carrots carrots onions lettuce lettuce"
+    "carrots carrots peas peas peas"
+    "carrots carrots tomatoes tomatoes tomatoes";
+}
+#level-5 .peas {
+  grid-area: peas;
+}
+#level-5 .onions {
+  grid-area: onions;
+}
+#level-5 .tomatoes {
+  grid-area: tomatoes;
+}
+#level-5 .lettuce {
+  grid-area: lettuce;
+}
+#level-5 .carrots {
+  grid-area: carrots;
+}
+
+#level-6 {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+  grid-template-rows: 1fr 1fr 1fr 1fr;
+  grid-template-areas:
+    "carrots carrots carrots carrots carrots"
+    "onions peas peas peas tomatoes"
+    "onions peas peas peas tomatoes"
+    "lettuce lettuce lettuce lettuce lettuce";
+}
+#level-6 .peas {
+  grid-area: peas;
+}
+#level-6 .onions {
+  grid-area: onions;
+}
+#level-6 .tomatoes {
+  grid-area: tomatoes;
+}
+#level-6 .lettuce {
+  grid-area: lettuce;
+}
+#level-6 .carrots {
+  grid-area: carrots;
+}
+
+#level-7 {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+}
+
+#level-8 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 2px;
+}
+
+#level-9 {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 2px;
+}

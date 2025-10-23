@@ -15,3 +15,12 @@ body {
   background-color: wheat;
   text-align: center;
 }
+
+.garden {
+  display: grid;
+  justify-content: center;
+  align-content: center;
+  grid-auto-flow: dense;
+  width: fit-content;
+  margin: 0 auto;
+}
